@@ -1,0 +1,12 @@
+sentence-transformers
+datasets
+transformers
+torch
+faiss-cpu
+scikit-learn
+groq
+python-dotenv
+pandas
+numpy
+tqdm
+pillow
