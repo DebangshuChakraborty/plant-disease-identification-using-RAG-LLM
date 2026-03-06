@@ -1,4 +1,3 @@
-```markdown
 # Plant disease identification using RAG-LLM
 **A Novel State-of-the-art Retrieval-Augmented Generation Pipeline for Plant Disease Identification**
 
@@ -69,21 +68,6 @@ python main.py
 
 ```
 
----
-
-## 📊 Technical Workflow
-
-1. **Embedding:** The query image is processed by the CLIP Vision Transformer to generate a 768-dimensional vector.
-2. **Retrieval:** FAISS performs a similarity search across both KB1 and KB2 to find the top 100 neighbors.
-3. **Species Filtering:** The system filters retrieved items to ensure the context matches the specific plant species (e.g., "Tomato").
-4. **Prompting:** A dynamic system/user prompt is constructed based on the count of relevant visual examples found.
-5. **Generation:** The LLM acts as a pure classifier, returning only the predicted disease name.
-
----
-
-## 📝 Note on Large Files
-
-The `.index` files in the `models/` folder are excluded from the main repository due to size constraints. Users should ensure these files are generated locally or downloaded from a provided source before running `main.py`.
 
 ---
 
