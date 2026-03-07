@@ -76,7 +76,7 @@ Copyright (c) 2026 Debangshu Chakraborty. All rights reserved.
 
 This source code is part of an ongoing Ph.D. research work and is intended for publication. It is provided here for transparency, peer review, and academic reproducibility only.
 
-View-Only Access: You are permitted to view and audit this code.
+View-Only Access: You are only permitted to view this code.
 
 No Functional Use: Permission is NOT granted to run, execute, or use this code for any personal, academic, or commercial projects.
 
